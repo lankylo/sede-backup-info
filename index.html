@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How SEDE Backup protects private research archives with encrypted copies in Google Drive.">
+  <title>SEDE Backup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>SEDE Backup</a>
+  <a href="privacy.html">Privacy policy</a>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <p class="label">Personal backup utility</p>
+      <h1>SEDE Backup</h1>
+      <p class="lead">SEDE Backup helps its owner recover private research records if the original computer fails. It saves encrypted copies in the owner’s Google Drive.</p>
+    </div>
+    <svg viewBox="0 0 240 210" aria-hidden="true" fill="none" stroke="#154435" stroke-width="3" stroke-linejoin="round">
+      <defs>
+        <g id="layer">
+          <path d="M26 74v16l94 47 94-47V74" fill="#72bd9e"/>
+          <path d="M26 74l94-47 94 47-94 47z" fill="#d5f4e4"/>
+          <path d="M120 121v16"/>
+          <path d="M42 88l10 5" stroke-linecap="round"/>
+        </g>
+      </defs>
+      <use href="#layer" y="62"/><use href="#layer" y="31"/><use href="#layer"/>
+      <path d="M99 55V37a21 21 0 0 1 42 0v18" stroke-width="8"/>
+      <rect x="85" y="49" width="70" height="52" rx="9" fill="#154435"/>
+      <path d="M106 75l10 10 19-21" stroke="#c4f4be" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <section>
+    <h2>How the backup works</h2>
+    <ol>
+      <li><strong>Encrypt on the computer.</strong> The utility encrypts the archive and its filename before upload. The owner keeps the recovery keys separately.</li>
+      <li><strong>Save to Google Drive.</strong> The owner grants access through Google. The utility requests permission to manage files it creates or the owner specifically shares with it.</li>
+      <li><strong>Check the copy.</strong> The utility downloads and decrypts each new backup, then compares its SHA-256 checksum with the original.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Who can use it?</h2>
+    <p>The developer, <a href="https://github.com/lankylo">lankylo</a>, operates SEDE Backup for personal use. This site provides information only. Visitors cannot sign in, connect a Drive account or view any backups here.</p>
+    <a class="action" href="privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+<footer>SEDE Backup <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>

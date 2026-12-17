@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How SEDE Backup accesses, protects, retains and deletes Google Drive data.">
+  <title>Privacy policy · SEDE Backup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>SEDE Backup</a>
+  <a href="./">Home</a>
+</header>
+<main>
+  <p class="label">SEDE Backup</p>
+  <h1>Privacy policy</h1>
+  <p class="lead">SEDE Backup is a personal utility. The developer is the sole user and controls the Google account, backup service and recovery keys.</p>
+  <section>
+    <h2>Google data and permissions</h2>
+    <p>SEDE Backup uses rclone and Google OAuth to request the <code>drive.file</code> permission. This allows the utility to create, read, update and delete Drive files it creates or the owner specifically opens or shares with it. The utility uses this access to store, verify and recover its own encrypted backups.</p>
+    <p>The utility processes backup contents and file metadata such as identifiers, names, sizes and modification times. An account storage check may also read quota information. Google handles sign-in. The utility stores authorisation tokens on the owner’s devices so scheduled backups can run unattended.</p>
+  </section>
+  <section>
+    <h2>Protection and sharing</h2>
+    <p>The utility encrypts backup contents and filenames before sending them to Google Drive over HTTPS. The owner keeps credentials and encryption keys separate from the uploaded files. Local verification records include timestamps, backup slot numbers and checksums.</p>
+    <p>Google stores the encrypted files. The developer does not sell Google user data, share it with advertisers, or use it to train AI models. Use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </section>
+  <section>
+    <h2>Retention and deletion</h2>
+    <p>The utility rotates through three current backup files. Each can contain multiple recovery points. Google Drive may retain prior versions and items in the bin. Existing manual backups and local copies have separate retention periods.</p>
+    <p>To end access, the owner can stop the backup service, revoke SEDE Backup in <a href="https://myaccount.google.com/connections">Google Account connections</a> and remove saved tokens. Revoking access leaves existing files in place. To remove the data, the owner can delete the backup files, empty the Drive bin and remove any local copies and verification records separately.</p>
+  </section>
+  <section>
+    <h2>Website and contact</h2>
+    <p>This website has no sign-in forms or analytics scripts. GitHub Pages hosts it and may log visitor connections as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <p>For privacy or deletion questions, contact <a href="https://github.com/lankylo">the developer</a> using the support email shown on Google’s consent screen.</p>
+  </section>
+</main>
+<footer>SEDE Backup <a href="./">Home</a></footer>
+</body>
+</html>
